@@ -1,0 +1,14 @@
+C:\PLT\Code Project\project\helloWorld1-cs\bin\Debug\net10.0\helloWorld1-cs.exe
+C:\PLT\Code Project\project\helloWorld1-cs\bin\Debug\net10.0\helloWorld1-cs.deps.json
+C:\PLT\Code Project\project\helloWorld1-cs\bin\Debug\net10.0\helloWorld1-cs.runtimeconfig.json
+C:\PLT\Code Project\project\helloWorld1-cs\bin\Debug\net10.0\helloWorld1-cs.dll
+C:\PLT\Code Project\project\helloWorld1-cs\bin\Debug\net10.0\helloWorld1-cs.pdb
+C:\PLT\Code Project\project\helloWorld1-cs\obj\Debug\net10.0\helloWorld1-cs.GeneratedMSBuildEditorConfig.editorconfig
+C:\PLT\Code Project\project\helloWorld1-cs\obj\Debug\net10.0\helloWorld1-cs.AssemblyInfoInputs.cache
+C:\PLT\Code Project\project\helloWorld1-cs\obj\Debug\net10.0\helloWorld1-cs.AssemblyInfo.cs
+C:\PLT\Code Project\project\helloWorld1-cs\obj\Debug\net10.0\helloWorld1-cs.csproj.CoreCompileInputs.cache
+C:\PLT\Code Project\project\helloWorld1-cs\obj\Debug\net10.0\helloWorld1-cs.dll
+C:\PLT\Code Project\project\helloWorld1-cs\obj\Debug\net10.0\refint\helloWorld1-cs.dll
+C:\PLT\Code Project\project\helloWorld1-cs\obj\Debug\net10.0\helloWorld1-cs.pdb
+C:\PLT\Code Project\project\helloWorld1-cs\obj\Debug\net10.0\helloWorld1-cs.genruntimeconfig.cache
+C:\PLT\Code Project\project\helloWorld1-cs\obj\Debug\net10.0\ref\helloWorld1-cs.dll
